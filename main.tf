@@ -2,6 +2,7 @@ data "aws_availability_zones" "available" {
   state = "available"
 }
 
+
 module "ecr" {
   source = "https://github.com/satyakrishna443-tech/aws-eks-modules.git//ecr?ref=main"
 
