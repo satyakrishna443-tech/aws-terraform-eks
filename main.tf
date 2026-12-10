@@ -3,14 +3,14 @@ data "aws_availability_zones" "available" {
 }
 
 module "ecr" {
-  source = "https://github.com/satyakrishna443-tech/aws-eks-modules.git//ecr?ref=mainr"
+  source = "https://github.com/satyakrishna443-tech/aws-eks-modules.git//ecr?ref=main"
 
   name = var.ecr_repository_name
   tags = var.tags
 }
 
 module "vpc" {
-  source = "https://github.com/satyakrishna443-tech/aws-eks-modules.git//vpc?ref=mainc"
+  source = "https://github.com/satyakrishna443-tech/aws-eks-modules.git//vpc?ref=main"
 
   vpc_name        = var.vpc_name
   vpc_cidr        = var.vpc_cidr
